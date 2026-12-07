@@ -6,7 +6,7 @@
 Here are some ideas to get you started:
 
 -->
-- I'm a junior CS student at Georgia Tech. I am a Full-Stack Developer with many interests within software development, AI, and ML. 
+- I'm a junior CS student at Georgia Tech. I am a Full-Stack Developer with many interests within backend, AI infra, retrieval, distributed systems, and low-latency systems.
 
 - Email: bhimanieshan@gmail.com
 - LinkedIn: www.linkedin.com/in/eshan-bhimani
